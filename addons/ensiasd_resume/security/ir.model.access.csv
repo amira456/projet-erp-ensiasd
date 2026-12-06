@@ -1,4 +1,0 @@
-id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_course_doc_prof,course.doc.professeur,model_ensiasd_course_document,group_professeur,1,1,1,1
-access_course_doc_etu,course.doc.etudiant,model_ensiasd_course_document,group_etudiant,1,0,0,0
-access_course_doc_admin,course.doc.admin,model_ensiasd_course_document,base.group_system,1,1,1,1
