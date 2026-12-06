@@ -1,0 +1,9 @@
+﻿id_prof,nom,prenom,email,telephone,filiere,modules
+P001,Lahlou,Youssef,youssef.lahlou@ensiasd.ma,+212 5 50 39 28 08,GI,Développement Web
+P002,Lakhal,Yassine,yassine.lakhal@ensiasd.ma,+212 7 87 84 42 39,ID,Machine Learning; Entrepôts de données
+P003,Tahiri,Meryem,meryem.tahiri@ensiasd.ma,,GI,Systèmes d'exploitation; Bases de données
+P004,Ouazzani,Ayoub,ayoub.ouazzani@ensiasd.ma,+212 5 99 10 09 53,ID,Machine Learning
+P005,Tahiri,Zineb,zineb.tahiri@ensiasd.ma,+212 6 36 72 67 67,GI,Réseaux
+P006,Bennani,Meriem,meriem.bennani@ensiasd.ma,+212 7 65 62 53 30,ID,Visualisation de données; Statistiques et probabilités
+P007,Raji,Rachid,rachid.raji@ensiasd.ma,+212 6 29 80 66 90,GI,Systèmes d'exploitation; Développement Web
+P008,El Amrani,Anas,anas.elamrani@ensiasd.ma,+212 5 79 51 91 12,ID,Entrepôts de données; Visualisation de données

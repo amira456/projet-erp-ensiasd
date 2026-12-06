@@ -1,0 +1,72 @@
+﻿fichier,ligne_excel,type,champ,avant,apres,detectee
+Etudiants,5,faute / abréviation de filière,Filière,Ingénierie des Données,ID,oui
+Etudiants,11,faute / abréviation de filière,Filière,Ingénierie des Données,Ingenierie des donnees,oui
+Etudiants,16,faute / abréviation de filière,Filière,Génie Informatique,Génie Informatiqe,oui
+Etudiants,23,faute / abréviation de filière,Filière,Génie Informatique,Genie Informatique,oui
+Etudiants,29,faute / abréviation de filière,Filière,Ingénierie des Données,ID,oui
+Etudiants,33,faute / abréviation de filière,Filière,Génie Informatique,genie informatique,oui
+Etudiants,5,casse,Nom,Belkadi,BELKADI,oui
+Etudiants,16,casse,Nom,Raji,raji,oui
+Etudiants,29,casse,Nom,Belkadi,BELKADI,oui
+Etudiants,7,casse et espaces,Prénom,Hiba,  HIBA ,oui
+Etudiants,19,casse et espaces,Prénom,Rachid,  RACHID ,oui
+Etudiants,14,email invalide,Email,dounia.tazi@etu.ensiasd.ma,dounia.tazi#etu.ensiasd.ma,oui
+Etudiants,13,valeur manquante,Filière,Génie Informatique,,oui
+Etudiants,38,doublon variante,ligne,ligne 9,"copie modifiée {'ID': 101, 'Nom': 'EL FASSI'}",oui
+Etudiants,39,doublon variante,ligne,ligne 25,"copie modifiée {'ID': 102, 'Prénom': 'anas'}",oui
+Professeurs,3,casse,Nom,Lakhal,LAKHAL,oui
+Professeurs,7,casse,Nom,Bennani,bennani,oui
+Professeurs,4,accents oubliés,Modules_enseignés,Systèmes d'exploitation; Bases de données,Systemes d'exploitation; Bases de donnees,oui
+Modules,4,faute / abréviation de filière,Filière,Génie Informatique,GI,oui
+Modules,6,faute / abréviation de filière,Filière,Génie Informatique,genie informatique,oui
+Modules,8,faute / abréviation de filière,Filière,Ingénierie des Données,Ing. des Données,oui
+Modules,10,faute / abréviation de filière,Filière,Ingénierie des Données,Ingénierie des Donnees,oui
+Modules,3,accents oubliés,Intitulé,Bases de données,Bases de donnees,oui
+Modules,9,casse,Intitulé,Machine Learning,machine learning,oui
+Modules,8,casse,Responsable,LAKHAL Yassine,lakhal yassine,oui
+Modules,5,casse,Code_module,GI4,gi4,oui
+Horaires_enseignement,5,casse,Jour,Mercredi,mercredi,oui
+Horaires_enseignement,11,abréviation,Jour,Mercredi,Mer.,oui
+Horaires_enseignement,14,accents oubliés,Module,Développement Web,Developpement Web,oui
+Horaires_enseignement,16,faute de frappe,Module,Statistiques et probabilités,Statistiques et probabilité,oui
+Horaires_enseignement,9,format du nom,Professeur,Ouazzani Ayoub,Pr. Ouazzani Ayoub,oui
+Horaires_enseignement,13,casse,Professeur,Tahiri Zineb,TAHIRI ZINEB,oui
+Horaires_enseignement,7,casse et espaces,ID_Prof,P003,p003 ,oui
+Horaires_enseignement,20,valeur manquante,ID_Prof,P007,,oui
+Calendrier_controles,4,accents oubliés,Module,Réseaux,Reseaux,oui
+Calendrier_controles,3,faute / abréviation de filière,Filière,Génie Informatique,GI,oui
+Calendrier_controles,11,faute / abréviation de filière,Filière,Ingénierie des Données,Ingenierie des donnees,oui
+Calendrier_controles,8,format du nom,Surveillant_1,LAKHAL Yassine,Pr. LAKHAL Yassine,oui
+Calendrier_controles,5,casse,Surveillant_2,Raji Rachid,RAJI RACHID,oui
+Calendrier_controles,10,casse,Type,TP,tp,oui
+Calendrier_examens,4,accents oubliés,Module,Réseaux,Reseaux,oui
+Calendrier_examens,3,faute / abréviation de filière,Filière,Génie Informatique,GI,oui
+Calendrier_examens,11,faute / abréviation de filière,Filière,Ingénierie des Données,Ingenierie des donnees,oui
+Calendrier_examens,8,format du nom,Surveillant_1,Ouazzani Ayoub,Pr. Ouazzani Ayoub,oui
+Calendrier_examens,5,casse,Surveillant_2,Tahiri Zineb,TAHIRI ZINEB,oui
+Calendrier_examens,10,casse,Session,Rattrapage,rattrapage,oui
+Notes,5,virgule décimale,Note_controle,14.0,"14,0",oui
+Notes,24,virgule décimale,Note_controle,7.5,"7,5",oui
+Notes,43,virgule décimale,Note_controle,9.5,"9,5",oui
+Notes,62,virgule décimale,Note_controle,7.0,"7,0",oui
+Notes,81,virgule décimale,Note_controle,6.5,"6,5",oui
+Notes,100,virgule décimale,Note_controle,10.0,"10,0",oui
+Notes,119,virgule décimale,Note_controle,18.5,"18,5",oui
+Notes,138,virgule décimale,Note_controle,15.0,"15,0",oui
+Notes,157,virgule décimale,Note_controle,15.0,"15,0",oui
+Notes,176,virgule décimale,Note_controle,13.0,"13,0",oui
+Notes,12,valeur manquante,Note_examen,15.0,,oui
+Notes,57,valeur manquante,Note_examen,12.5,,oui
+Notes,122,valeur manquante,Note_examen,12.5,,oui
+Notes,35,valeur manquante,Note_finale,15.4,,oui
+Notes,101,valeur manquante,Note_finale,11.3,,oui
+Notes,72,note hors plage,Note_examen,7.0,21.5,oui
+Notes,142,note hors plage,Note_examen,10.0,-3,oui
+Notes,162,note hors plage,Note_examen,17.0,150,oui
+Notes,47,note finale incohérente,Note_finale,11.3,20,oui
+Notes,7,casse et espaces,Code_module,GI1,gi1 ,oui
+Notes,82,casse et espaces,Code_module,ID1,id1 ,oui
+Notes,92,clé inexistante,Code_module,GI1,GI9,oui
+Notes,102,clé inexistante,ID_Etudiant,21,99,oui
+Notes,177,doublon exact,ligne,ligne 17,copie modifiée {},oui
+Notes,178,doublon exact,ligne,ligne 62,copie modifiée {},oui

@@ -1,0 +1,8 @@
+﻿fichier,lues,doublons_supprimes,rejetees,lignes_conservees,lignes_corrigees,corrections,avertissements
+Professeurs,9,1,0,8,8,10,1
+Modules,11,1,0,10,9,15,5
+Etudiants,38,3,0,35,32,68,6
+Notes,177,2,2,173,22,22,0
+Horaires_enseignement,24,1,2,21,13,18,2
+Calendrier_controles,11,1,0,10,11,19,1
+Calendrier_examens,11,1,0,10,10,17,2

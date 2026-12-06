@@ -1,0 +1,170 @@
+﻿fichier,ligne_excel,champ,avant,apres,regle,statut
+Professeurs,2,Téléphone,0550392808,+212 5 50 39 28 08,format +212 X XX XX XX XX,corrigé
+Professeurs,3,Nom,LAKHAL,Lakhal,casse normalisée,corrigé
+Professeurs,3,Téléphone,0787844239,+212 7 87 84 42 39,format +212 X XX XX XX XX,corrigé
+Professeurs,4,Modules_enseignés,Systemes d'exploitation; Bases de donnees,Systèmes d'exploitation; Bases de données,intitulés de modules normalisés,corrigé
+Professeurs,5,Téléphone,0599100953,+212 5 99 10 09 53,format +212 X XX XX XX XX,corrigé
+Professeurs,6,Téléphone,0636726767,+212 6 36 72 67 67,format +212 X XX XX XX XX,corrigé
+Professeurs,7,Nom,bennani,Bennani,casse normalisée,corrigé
+Professeurs,7,Téléphone,+212 765625330,+212 7 65 62 53 30,format +212 X XX XX XX XX,corrigé
+Professeurs,8,Téléphone,0629806690,+212 6 29 80 66 90,format +212 X XX XX XX XX,corrigé
+Professeurs,9,Téléphone,0579519112,+212 5 79 51 91 12,format +212 X XX XX XX XX,corrigé
+Modules,3,Intitulé,Bases de donnees,Bases de données,intitulé du référentiel,corrigé
+Modules,3,Volume_horaire,TBD,,valeur non numérique supprimée,à compléter
+Modules,4,Filière,GI,Génie Informatique,filière normalisée,corrigé
+Modules,5,Code_module,gi4,GI4,espaces et casse,corrigé
+Modules,5,Volume_horaire,???,,valeur non numérique supprimée,à compléter
+Modules,6,Filière,genie informatique,Génie Informatique,filière normalisée,corrigé
+Modules,6,Volume_horaire,TBD,,valeur non numérique supprimée,à compléter
+Modules,7,Responsable,bennani Meriem,Bennani Meriem,nom du professeur normalisé,corrigé
+Modules,8,Filière,Ing. des Données,Ingénierie des Données,filière normalisée,corrigé
+Modules,8,Responsable,lakhal yassine,Lakhal Yassine,nom du professeur normalisé,corrigé
+Modules,9,Intitulé,machine learning,Machine Learning,intitulé du référentiel,corrigé
+Modules,9,Responsable,LAKHAL Yassine,Lakhal Yassine,nom du professeur normalisé,corrigé
+Modules,10,Filière,Ingénierie des Donnees,Ingénierie des Données,filière normalisée,corrigé
+Modules,11,Volume_horaire,???,,valeur non numérique supprimée,à compléter
+Modules,11,Responsable,bennani Meriem,Bennani Meriem,nom du professeur normalisé,corrigé
+Etudiants,2,Téléphone,0623756669,+212 6 23 75 66 69,format +212 X XX XX XX XX,corrigé
+Etudiants,2,Date_naissance,02/07/2004,2004-07-02,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,3,Téléphone,0739587039,+212 7 39 58 70 39,format +212 X XX XX XX XX,corrigé
+Etudiants,4,Téléphone,0660992979,+212 6 60 99 29 79,format +212 X XX XX XX XX,corrigé
+Etudiants,4,Date_naissance,26/05/2004,2004-05-26,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,5,Nom,BELKADI,Belkadi,casse normalisée,corrigé
+Etudiants,5,Téléphone,0794374605,+212 7 94 37 46 05,format +212 X XX XX XX XX,corrigé
+Etudiants,5,Filière,ID,Ingénierie des Données,filière normalisée,corrigé
+Etudiants,5,Date_naissance,23/04/2004,2004-04-23,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,7,Prénom,  HIBA ,Hiba,casse et espaces normalisés,corrigé
+Etudiants,7,Téléphone,+212 681691040,+212 6 81 69 10 40,format +212 X XX XX XX XX,corrigé
+Etudiants,7,Date_naissance,09 Jul 2003,2003-07-09,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,8,Téléphone,+212 614308421,+212 6 14 30 84 21,format +212 X XX XX XX XX,corrigé
+Etudiants,8,Date_naissance,07 Feb 2002,2002-02-07,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,9,Téléphone,0728740864,+212 7 28 74 08 64,format +212 X XX XX XX XX,corrigé
+Etudiants,9,Date_naissance,14 Oct 2005,2005-10-14,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,11,Téléphone,0625374874,+212 6 25 37 48 74,format +212 X XX XX XX XX,corrigé
+Etudiants,11,Filière,Ingenierie des donnees,Ingénierie des Données,filière normalisée,corrigé
+Etudiants,11,Date_naissance,04/06/2005,2005-06-04,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,12,Téléphone,0795758349,+212 7 95 75 83 49,format +212 X XX XX XX XX,corrigé
+Etudiants,12,Date_naissance,25/06/2001,2001-06-25,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,13,Téléphone,+212 658718453,+212 6 58 71 84 53,format +212 X XX XX XX XX,corrigé
+Etudiants,13,Date_naissance,08 Jan 2001,2001-01-08,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,14,Email,dounia.tazi#etu.ensiasd.ma,dounia.tazi@etu.ensiasd.ma,« # » remplacé par « @ »,corrigé
+Etudiants,14,Téléphone,0627232410,+212 6 27 23 24 10,format +212 X XX XX XX XX,corrigé
+Etudiants,15,Téléphone,0797225156,+212 7 97 22 51 56,format +212 X XX XX XX XX,corrigé
+Etudiants,15,Date_naissance,08/04/2000,2000-04-08,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,16,Nom,raji,Raji,casse normalisée,corrigé
+Etudiants,16,Téléphone,+212 619528530,+212 6 19 52 85 30,format +212 X XX XX XX XX,corrigé
+Etudiants,16,Filière,Génie Informatiqe,Génie Informatique,filière normalisée,corrigé
+Etudiants,16,Date_naissance,02 Feb 2001,2001-02-02,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,17,Téléphone,0686644106,+212 6 86 64 41 06,format +212 X XX XX XX XX,corrigé
+Etudiants,17,Date_naissance,07/07/2003,2003-07-07,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,19,Prénom,  RACHID ,Rachid,casse et espaces normalisés,corrigé
+Etudiants,19,Téléphone,0734627347,+212 7 34 62 73 47,format +212 X XX XX XX XX,corrigé
+Etudiants,19,Date_naissance,26 Aug 2000,2000-08-26,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,20,Téléphone,0632321899,+212 6 32 32 18 99,format +212 X XX XX XX XX,corrigé
+Etudiants,20,Date_naissance,02/07/2001,2001-07-02,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,21,Téléphone,0766775103,+212 7 66 77 51 03,format +212 X XX XX XX XX,corrigé
+Etudiants,21,Date_naissance,10/04/2001,2001-04-10,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,22,Téléphone,0616729990,+212 6 16 72 99 90,format +212 X XX XX XX XX,corrigé
+Etudiants,22,Date_naissance,03 Sep 2000,2000-09-03,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,23,Téléphone,0686460539,+212 6 86 46 05 39,format +212 X XX XX XX XX,corrigé
+Etudiants,23,Filière,Genie Informatique,Génie Informatique,filière normalisée,corrigé
+Etudiants,24,Téléphone,0763121477,+212 7 63 12 14 77,format +212 X XX XX XX XX,corrigé
+Etudiants,24,Date_naissance,25 Jun 2003,2003-06-25,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,25,Téléphone,0677898694,+212 6 77 89 86 94,format +212 X XX XX XX XX,corrigé
+Etudiants,25,Date_naissance,12/04/2000,2000-04-12,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,26,Téléphone,0799038526,+212 7 99 03 85 26,format +212 X XX XX XX XX,corrigé
+Etudiants,27,Téléphone,0737326368,+212 7 37 32 63 68,format +212 X XX XX XX XX,corrigé
+Etudiants,27,Date_naissance,09 Aug 2004,2004-08-09,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,28,Téléphone,0610475894,+212 6 10 47 58 94,format +212 X XX XX XX XX,corrigé
+Etudiants,29,Nom,BELKADI,Belkadi,casse normalisée,corrigé
+Etudiants,29,Téléphone,0683227889,+212 6 83 22 78 89,format +212 X XX XX XX XX,corrigé
+Etudiants,29,Filière,ID,Ingénierie des Données,filière normalisée,corrigé
+Etudiants,30,Téléphone,0738195995,+212 7 38 19 59 95,format +212 X XX XX XX XX,corrigé
+Etudiants,31,Téléphone,0713326769,+212 7 13 32 67 69,format +212 X XX XX XX XX,corrigé
+Etudiants,32,Téléphone,0673174945,+212 6 73 17 49 45,format +212 X XX XX XX XX,corrigé
+Etudiants,32,Date_naissance,27 May 2002,2002-05-27,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,33,Téléphone,0754058573,+212 7 54 05 85 73,format +212 X XX XX XX XX,corrigé
+Etudiants,33,Filière,genie informatique,Génie Informatique,filière normalisée,corrigé
+Etudiants,34,Téléphone,0715134794,+212 7 15 13 47 94,format +212 X XX XX XX XX,corrigé
+Etudiants,34,Date_naissance,26/12/2002,2002-12-26,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,35,Téléphone,0710226999,+212 7 10 22 69 99,format +212 X XX XX XX XX,corrigé
+Etudiants,35,Date_naissance,03 Jul 2002,2002-07-03,date convertie en AAAA-MM-JJ,corrigé
+Etudiants,36,Téléphone,0799508850,+212 7 99 50 88 50,format +212 X XX XX XX XX,corrigé
+Etudiants,36,Date_naissance,18/05/2005,2005-05-18,date convertie en AAAA-MM-JJ,corrigé
+Notes,5,Note_controle,"14,0",14,virgule décimale -> point,corrigé
+Notes,7,Code_module,gi1 ,GI1,espaces et casse,corrigé
+Notes,12,Note_examen,,15,note manquante reconstituée à partir de la note finale,à vérifier
+Notes,24,Note_controle,"7,5",7.5,virgule décimale -> point,corrigé
+Notes,35,Note_finale,,15.4,note finale recalculée (40 % contrôle + 60 % examen),corrigé
+Notes,43,Note_controle,"9,5",9.5,virgule décimale -> point,corrigé
+Notes,47,Note_finale,20,11.3,note finale incohérente recalculée,à vérifier
+Notes,57,Note_examen,,12.5,note manquante reconstituée à partir de la note finale,à vérifier
+Notes,62,Note_controle,"7,0",7,virgule décimale -> point,corrigé
+Notes,72,Note_examen,21.5,7,note hors plage reconstituée à partir de la note finale,à vérifier
+Notes,81,Note_controle,"6,5",6.5,virgule décimale -> point,corrigé
+Notes,82,Code_module,id1 ,ID1,espaces et casse,corrigé
+Notes,100,Note_controle,"10,0",10,virgule décimale -> point,corrigé
+Notes,101,Note_finale,,11.3,note finale recalculée (40 % contrôle + 60 % examen),corrigé
+Notes,119,Note_controle,"18,5",18.5,virgule décimale -> point,corrigé
+Notes,122,Note_examen,,12.5,note manquante reconstituée à partir de la note finale,à vérifier
+Notes,138,Note_controle,"15,0",15,virgule décimale -> point,corrigé
+Notes,142,Note_examen,-3,10,note hors plage reconstituée à partir de la note finale,à vérifier
+Notes,157,Note_controle,"15,0",15,virgule décimale -> point,corrigé
+Notes,162,Note_examen,150,17,note hors plage reconstituée à partir de la note finale,à vérifier
+Notes,176,Note_controle,"13,0",13,virgule décimale -> point,corrigé
+Notes,178,Note_controle,"7,0",7,virgule décimale -> point,corrigé
+Etudiants,13,Filière,,Génie Informatique,filière déduite des modules notés,à vérifier
+Horaires_enseignement,4,Professeur,LAKHAL Yassine,Lakhal Yassine,nom du professeur normalisé,corrigé
+Horaires_enseignement,5,Professeur,LAKHAL Yassine,Lakhal Yassine,nom du professeur normalisé,corrigé
+Horaires_enseignement,5,Jour,mercredi,Mercredi,jour normalisé,corrigé
+Horaires_enseignement,6,Professeur,LAKHAL Yassine,Lakhal Yassine,nom du professeur normalisé,corrigé
+Horaires_enseignement,7,ID_Prof,p003 ,P003,espaces et casse,corrigé
+Horaires_enseignement,7,Heure,10h45-12h45,10:45-12:45,format HH:MM-HH:MM,corrigé
+Horaires_enseignement,9,Professeur,Pr. Ouazzani Ayoub,Ouazzani Ayoub,nom du professeur normalisé,corrigé
+Horaires_enseignement,11,Jour,Mer.,Mercredi,jour normalisé,corrigé
+Horaires_enseignement,11,Heure,08h30-10h30,08:30-10:30,format HH:MM-HH:MM,corrigé
+Horaires_enseignement,13,Professeur,TAHIRI ZINEB,Tahiri Zineb,nom du professeur normalisé,corrigé
+Horaires_enseignement,14,Module,Developpement Web,Développement Web,intitulé normalisé,corrigé
+Horaires_enseignement,15,Professeur,bennani Meriem,Bennani Meriem,nom du professeur normalisé,corrigé
+Horaires_enseignement,16,Professeur,bennani Meriem,Bennani Meriem,nom du professeur normalisé,corrigé
+Horaires_enseignement,16,Module,Statistiques et probabilité,Statistiques et probabilités,intitulé normalisé,corrigé
+Horaires_enseignement,16,Heure,10h45-12h45,10:45-12:45,format HH:MM-HH:MM,corrigé
+Horaires_enseignement,17,Professeur,bennani Meriem,Bennani Meriem,nom du professeur normalisé,corrigé
+Horaires_enseignement,18,Professeur,bennani Meriem,Bennani Meriem,nom du professeur normalisé,corrigé
+Horaires_enseignement,20,ID_Prof,,P007,ID déduit du nom du professeur,corrigé
+Calendrier_controles,2,Date,16 Apr 2026,2026-04-16,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_controles,3,Filière,GI,Génie Informatique,filière normalisée,corrigé
+Calendrier_controles,3,Date,30 Mar 2026,2026-03-30,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_controles,4,Module,Reseaux,Réseaux,intitulé normalisé,corrigé
+Calendrier_controles,4,Date,23/04/2026,2026-04-23,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_controles,5,Surveillant_2,RAJI RACHID,Raji Rachid,nom du professeur normalisé,corrigé
+Calendrier_controles,6,Date,24/04/2026,2026-04-24,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_controles,7,Date,22 Mar 2026,2026-03-22,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_controles,7,Surveillant_1,bennani Meriem,Bennani Meriem,nom du professeur normalisé,corrigé
+Calendrier_controles,8,Date,30/04/2026,2026-04-30,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_controles,8,Surveillant_1,Pr. LAKHAL Yassine,Lakhal Yassine,nom du professeur normalisé,corrigé
+Calendrier_controles,8,Surveillant_2,bennani Meriem,Bennani Meriem,nom du professeur normalisé,corrigé
+Calendrier_controles,9,Surveillant_2,bennani Meriem,Bennani Meriem,nom du professeur normalisé,corrigé
+Calendrier_controles,10,Type,tp,TP,libellé normalisé,corrigé
+Calendrier_controles,10,Date,06/03/2026,2026-03-06,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_controles,10,Surveillant_2,LAKHAL Yassine,Lakhal Yassine,nom du professeur normalisé,corrigé
+Calendrier_controles,11,Filière,Ingenierie des donnees,Ingénierie des Données,filière normalisée,corrigé
+Calendrier_controles,11,Surveillant_1,bennani Meriem,Bennani Meriem,nom du professeur normalisé,corrigé
+Calendrier_controles,12,Date,16 Apr 2026,2026-04-16,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_examens,2,Date,12/06/2026,2026-06-12,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_examens,3,Filière,GI,Génie Informatique,filière normalisée,corrigé
+Calendrier_examens,4,Module,Reseaux,Réseaux,intitulé normalisé,corrigé
+Calendrier_examens,4,Date,09 Jun 2026,2026-06-09,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_examens,5,Date,06/06/2026,2026-06-06,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_examens,5,Surveillant_2,TAHIRI ZINEB,Tahiri Zineb,nom du professeur normalisé,corrigé
+Calendrier_examens,7,Surveillant_2,LAKHAL Yassine,Lakhal Yassine,nom du professeur normalisé,corrigé
+Calendrier_examens,8,Date,09/06/2026,2026-06-09,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_examens,8,Surveillant_1,Pr. Ouazzani Ayoub,Ouazzani Ayoub,nom du professeur normalisé,corrigé
+Calendrier_examens,8,Surveillant_2,LAKHAL Yassine,Lakhal Yassine,nom du professeur normalisé,corrigé
+Calendrier_examens,9,Date,19/06/2026,2026-06-19,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_examens,9,Surveillant_2,LAKHAL Yassine,Lakhal Yassine,nom du professeur normalisé,corrigé
+Calendrier_examens,10,Session,rattrapage,Rattrapage,libellé normalisé,corrigé
+Calendrier_examens,10,Surveillant_2,LAKHAL Yassine,Lakhal Yassine,nom du professeur normalisé,corrigé
+Calendrier_examens,11,Filière,Ingenierie des donnees,Ingénierie des Données,filière normalisée,corrigé
+Calendrier_examens,11,Date,15 Jun 2026,2026-06-15,date convertie en AAAA-MM-JJ,corrigé
+Calendrier_examens,12,Date,12/06/2026,2026-06-12,date convertie en AAAA-MM-JJ,corrigé

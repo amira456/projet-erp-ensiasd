@@ -1,0 +1,11 @@
+id,name,code,filiere_id/id,semester
+mod_GI1,Programmation Python,GI1,fil_GI,S1
+mod_GI2,Bases de données,GI2,fil_GI,S1
+mod_GI3,Réseaux,GI3,fil_GI,S2
+mod_GI4,Systèmes d'exploitation,GI4,fil_GI,S2
+mod_GI5,Développement Web,GI5,fil_GI,S1
+mod_ID1,Statistiques et probabilités,ID1,fil_ID,S2
+mod_ID2,Entrepôts de données,ID2,fil_ID,S2
+mod_ID3,Machine Learning,ID3,fil_ID,S2
+mod_ID4,Big Data et Spark,ID4,fil_ID,S1
+mod_ID5,Visualisation de données,ID5,fil_ID,S2

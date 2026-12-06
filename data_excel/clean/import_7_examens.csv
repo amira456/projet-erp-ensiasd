@@ -1,0 +1,11 @@
+name,start,stop,categ_ids,location,description
+Examen Rattrapage - Programmation Python (GI),2026-06-12 14:00:00,2026-06-12 16:00:00,Examen,Amphi A,"Surveillants : Raji Rachid, Tahiri Zineb"
+Examen Normale - Bases de données (GI),2026-06-11 10:45:00,2026-06-11 12:45:00,Examen,Amphi A,"Surveillants : Lahlou Youssef, Tahiri Meryem"
+Examen Rattrapage - Réseaux (GI),2026-06-09 10:45:00,2026-06-09 12:45:00,Examen,,"Surveillants : Tahiri Meryem, Raji Rachid"
+Examen Rattrapage - Systèmes d'exploitation (GI),2026-06-06 10:45:00,2026-06-06 12:45:00,Examen,Amphi B,"Surveillants : Tahiri Meryem, Tahiri Zineb"
+Examen Rattrapage - Développement Web (GI),2026-06-18 10:45:00,2026-06-18 12:45:00,Examen,Amphi C,Surveillants : Lahlou Youssef
+Examen Rattrapage - Statistiques et probabilités (ID),2026-06-01 16:15:00,2026-06-01 18:15:00,Examen,Amphi B,"Surveillants : El Amrani Anas, Lakhal Yassine"
+Examen Rattrapage - Entrepôts de données (ID),2026-06-09 08:30:00,2026-06-09 10:30:00,Examen,Amphi B,"Surveillants : Ouazzani Ayoub, Lakhal Yassine"
+Examen Normale - Machine Learning (ID),2026-06-19 14:00:00,2026-06-19 16:00:00,Examen,Amphi A,"Surveillants : El Amrani Anas, Lakhal Yassine"
+Examen Rattrapage - Big Data et Spark (ID),2026-06-18 10:45:00,2026-06-18 12:45:00,Examen,Amphi C,"Surveillants : Ouazzani Ayoub, Lakhal Yassine"
+Examen Rattrapage - Visualisation de données (ID),2026-06-15 16:15:00,2026-06-15 18:15:00,Examen,Amphi B,"Surveillants : El Amrani Anas, Ouazzani Ayoub"

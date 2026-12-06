@@ -1,0 +1,22 @@
+﻿ligne,id_prof,professeur,filiere,code_module,jour,debut,fin,salle
+2,P001,Lahlou Youssef,GI,GI2,Mardi,10:45,12:45,S7
+3,P001,Lahlou Youssef,GI,GI1,Vendredi,16:15,18:15,S15
+4,P002,Lakhal Yassine,ID,ID1,Jeudi,10:45,12:45,S19
+5,P002,Lakhal Yassine,ID,ID1,Mercredi,16:15,18:15,S10
+7,P003,Tahiri Meryem,GI,GI4,Jeudi,10:45,12:45,S1
+8,P003,Tahiri Meryem,GI,GI4,Jeudi,14:00,16:00,S6
+9,P004,Ouazzani Ayoub,ID,ID2,Vendredi,08:30,10:30,S19
+10,P004,Ouazzani Ayoub,ID,ID1,Mardi,08:30,10:30,S15
+11,P004,Ouazzani Ayoub,ID,ID2,Mercredi,08:30,10:30,S7
+12,P005,Tahiri Zineb,GI,GI3,Jeudi,14:00,16:00,S9
+13,P005,Tahiri Zineb,GI,GI4,Jeudi,14:00,16:00,S1
+14,P005,Tahiri Zineb,GI,GI5,Mercredi,08:30,10:30,S8
+15,P006,Bennani Meriem,ID,ID1,Mardi,08:30,10:30,S7
+16,P006,Bennani Meriem,ID,ID1,Jeudi,10:45,12:45,S4
+17,P006,Bennani Meriem,ID,ID5,Mercredi,10:45,12:45,S12
+18,P006,Bennani Meriem,ID,ID2,Mardi,08:30,10:30,S10
+19,P007,Raji Rachid,GI,GI5,Vendredi,08:30,10:30,S13
+21,P008,El Amrani Anas,ID,ID3,Vendredi,08:30,10:30,S2
+22,P008,El Amrani Anas,ID,ID3,Lundi,16:15,18:15,S17
+23,P008,El Amrani Anas,ID,ID3,Jeudi,08:30,10:30,S4
+24,P008,El Amrani Anas,ID,ID4,Jeudi,14:00,16:00,S5

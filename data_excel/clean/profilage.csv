@@ -1,0 +1,82 @@
+﻿fichier,indicateur,valeur
+Etudiants,lignes,38
+Etudiants,colonnes,9
+Etudiants,valeurs manquantes : Email,3
+Etudiants,valeurs manquantes : Téléphone,3
+Etudiants,valeurs manquantes : Filière,1
+Etudiants,valeurs manquantes : Date_naissance,3
+Etudiants,doublons exacts (lignes identiques),0
+Etudiants,doublons sur la clé ['CNE'],3
+Etudiants,cellules avec espaces parasites,2
+Etudiants,casse incohérente : Nom,4
+Etudiants,casse incohérente : Prénom,3
+Etudiants,casse incohérente : Filière,1
+Etudiants,écritures différentes de la filière,8
+Etudiants,format de date Date_naissance : JJ/MM/AAAA,14
+Etudiants,format de date Date_naissance : AAAA-MM-JJ,9
+Etudiants,format de date Date_naissance : JJ Mois AAAA,12
+Etudiants,format de téléphone : 0XXXXXXXXX,31
+Etudiants,format de téléphone : +212 XXXXXXXXX,4
+Etudiants,e-mails invalides,1
+Professeurs,lignes,9
+Professeurs,colonnes,7
+Professeurs,valeurs manquantes : Téléphone,1
+Professeurs,doublons exacts (lignes identiques),1
+Professeurs,doublons sur la clé ['ID_Prof'],1
+Professeurs,cellules avec espaces parasites,0
+Professeurs,casse incohérente : Nom,2
+Professeurs,écritures différentes de la filière,2
+Professeurs,format de téléphone : 0XXXXXXXXX,7
+Professeurs,format de téléphone : +212 XXXXXXXXX,1
+Professeurs,e-mails invalides,0
+Modules,lignes,11
+Modules,colonnes,6
+Modules,valeurs manquantes : Volume_horaire,1
+Modules,doublons exacts (lignes identiques),1
+Modules,doublons sur la clé ['Code_module'],1
+Modules,cellules avec espaces parasites,0
+Modules,casse incohérente : Filière,1
+Modules,écritures différentes de la filière,6
+Horaires_enseignement,lignes,24
+Horaires_enseignement,colonnes,7
+Horaires_enseignement,valeurs manquantes : ID_Prof,1
+Horaires_enseignement,valeurs manquantes : Heure,2
+Horaires_enseignement,valeurs manquantes : Salle,2
+Horaires_enseignement,doublons exacts (lignes identiques),1
+Horaires_enseignement,cellules avec espaces parasites,1
+Horaires_enseignement,casse incohérente : Professeur,1
+Horaires_enseignement,casse incohérente : Jour,1
+Horaires_enseignement,écritures différentes de la filière,2
+Calendrier_controles,lignes,11
+Calendrier_controles,colonnes,7
+Calendrier_controles,valeurs manquantes : Surveillant_2,1
+Calendrier_controles,doublons exacts (lignes identiques),1
+Calendrier_controles,cellules avec espaces parasites,0
+Calendrier_controles,casse incohérente : Surveillant_2,1
+Calendrier_controles,écritures différentes de la filière,4
+Calendrier_controles,format de date Date : JJ Mois AAAA,4
+Calendrier_controles,format de date Date : JJ/MM/AAAA,4
+Calendrier_controles,format de date Date : AAAA-MM-JJ,3
+Calendrier_examens,lignes,11
+Calendrier_examens,colonnes,8
+Calendrier_examens,valeurs manquantes : Salle,1
+Calendrier_examens,doublons exacts (lignes identiques),1
+Calendrier_examens,cellules avec espaces parasites,0
+Calendrier_examens,casse incohérente : Surveillant_2,1
+Calendrier_examens,écritures différentes de la filière,4
+Calendrier_examens,format de date Date : JJ/MM/AAAA,5
+Calendrier_examens,format de date Date : AAAA-MM-JJ,4
+Calendrier_examens,format de date Date : JJ Mois AAAA,2
+Notes,lignes,177
+Notes,colonnes,5
+Notes,valeurs manquantes : Note_examen,3
+Notes,valeurs manquantes : Note_finale,2
+Notes,doublons exacts (lignes identiques),2
+Notes,"doublons sur la clé ['ID_Etudiant', 'Code_module']",2
+Notes,cellules avec espaces parasites,2
+Notes,Note_controle : virgule décimale,11
+Notes,Note_controle : hors plage 0-20,0
+Notes,Note_examen : virgule décimale,0
+Notes,Note_examen : hors plage 0-20,3
+Notes,Note_finale : virgule décimale,0
+Notes,Note_finale : hors plage 0-20,0

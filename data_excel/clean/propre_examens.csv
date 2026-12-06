@@ -1,0 +1,11 @@
+﻿ligne,filiere,code_module,type,date,debut,fin,salle,surveillants,ids_surveillants
+2,GI,GI1,Rattrapage,2026-06-12,14:00,16:00,Amphi A,"Raji Rachid, Tahiri Zineb","P007,P005"
+3,GI,GI2,Normale,2026-06-11,10:45,12:45,Amphi A,"Lahlou Youssef, Tahiri Meryem","P001,P003"
+4,GI,GI3,Rattrapage,2026-06-09,10:45,12:45,,"Tahiri Meryem, Raji Rachid","P003,P007"
+5,GI,GI4,Rattrapage,2026-06-06,10:45,12:45,Amphi B,"Tahiri Meryem, Tahiri Zineb","P003,P005"
+6,GI,GI5,Rattrapage,2026-06-18,10:45,12:45,Amphi C,Lahlou Youssef,P001
+7,ID,ID1,Rattrapage,2026-06-01,16:15,18:15,Amphi B,"El Amrani Anas, Lakhal Yassine","P008,P002"
+8,ID,ID2,Rattrapage,2026-06-09,08:30,10:30,Amphi B,"Ouazzani Ayoub, Lakhal Yassine","P004,P002"
+9,ID,ID3,Normale,2026-06-19,14:00,16:00,Amphi A,"El Amrani Anas, Lakhal Yassine","P008,P002"
+10,ID,ID4,Rattrapage,2026-06-18,10:45,12:45,Amphi C,"Ouazzani Ayoub, Lakhal Yassine","P004,P002"
+11,ID,ID5,Rattrapage,2026-06-15,16:15,18:15,Amphi B,"El Amrani Anas, Ouazzani Ayoub","P008,P004"

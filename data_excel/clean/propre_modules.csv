@@ -1,0 +1,11 @@
+﻿code,intitule,filiere,semestre,volume_horaire,responsable
+GI1,Programmation Python,GI,S1,42,Lahlou Youssef
+GI2,Bases de données,GI,S1,,Tahiri Meryem
+GI3,Réseaux,GI,S2,,Tahiri Zineb
+GI4,Systèmes d'exploitation,GI,S2,,Raji Rachid
+GI5,Développement Web,GI,S1,,Lahlou Youssef
+ID1,Statistiques et probabilités,ID,S2,56,Bennani Meriem
+ID2,Entrepôts de données,ID,S2,56,Lakhal Yassine
+ID3,Machine Learning,ID,S2,42,Lakhal Yassine
+ID4,Big Data et Spark,ID,S1,60,El Amrani Anas
+ID5,Visualisation de données,ID,S2,,Bennani Meriem

@@ -1,0 +1,11 @@
+﻿fichier,ligne_excel,detail
+Professeurs,10,doublon de la ligne 2 (ID P001)
+Modules,12,doublon de la ligne 2 (code GI1)
+Etudiants,37,même ID 4 et même CNE que la ligne 5
+Etudiants,38,même CNE 2970753705 que la ligne 9 (ID 101 remplacé par ID 8)
+Etudiants,39,même CNE 9904586976 que la ligne 25 (ID 102 remplacé par ID 24)
+Notes,177,"doublon de la ligne 17 (étudiant 4, module ID1)"
+Notes,178,"doublon de la ligne 62 (étudiant 13, module GI1)"
+Horaires_enseignement,25,doublon de la ligne 3
+Calendrier_controles,12,doublon de la ligne 2
+Calendrier_examens,12,doublon de la ligne 2

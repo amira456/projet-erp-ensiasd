@@ -1,0 +1,11 @@
+﻿ligne,filiere,code_module,type,date,debut,fin,salle,surveillants,ids_surveillants
+2,GI,GI1,TD,2026-04-16,14:00,16:00,,"Raji Rachid, Tahiri Meryem","P007,P003"
+3,GI,GI2,TP,2026-03-30,14:00,16:00,,"Lahlou Youssef, Raji Rachid","P001,P007"
+4,GI,GI3,Contrôle continu,2026-04-23,16:15,18:15,,Tahiri Zineb,P005
+5,GI,GI4,TD,2026-04-06,14:00,16:00,,"Tahiri Meryem, Raji Rachid","P003,P007"
+6,GI,GI5,TP,2026-04-24,10:45,12:45,,"Lahlou Youssef, Raji Rachid","P001,P007"
+7,ID,ID1,TP,2026-03-22,14:00,16:00,,"Bennani Meriem, Ouazzani Ayoub","P006,P004"
+8,ID,ID2,Contrôle continu,2026-04-30,16:15,18:15,,"Lakhal Yassine, Bennani Meriem","P002,P006"
+9,ID,ID3,Contrôle continu,2026-04-18,16:15,18:15,,"El Amrani Anas, Bennani Meriem","P008,P006"
+10,ID,ID4,TP,2026-03-06,10:45,12:45,,"El Amrani Anas, Lakhal Yassine","P008,P002"
+11,ID,ID5,TP,2026-04-07,14:00,16:00,,"Bennani Meriem, El Amrani Anas","P006,P008"

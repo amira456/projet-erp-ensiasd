@@ -1,0 +1,18 @@
+﻿fichier,ligne_excel,message
+Professeurs,4,valeur(s) manquante(s) : téléphone
+Modules,3,volume horaire manquant ou illisible
+Modules,4,volume horaire manquant ou illisible
+Modules,5,volume horaire manquant ou illisible
+Modules,6,volume horaire manquant ou illisible
+Modules,11,volume horaire manquant ou illisible
+Etudiants,6,"valeur(s) manquante(s) : e-mail, téléphone, date de naissance"
+Etudiants,10,"valeur(s) manquante(s) : e-mail, téléphone, date de naissance"
+Etudiants,13,valeur(s) manquante(s) : filière
+Etudiants,18,"valeur(s) manquante(s) : e-mail, téléphone, date de naissance"
+Etudiants,33,"même e-mail que d'autres étudiants (CNE différents) : ID 2 (ligne 3), ID 32 (ligne 33)"
+Etudiants,36,"même e-mail que d'autres étudiants (CNE différents) : ID 12 (ligne 13), ID 35 (ligne 36)"
+Horaires_enseignement,13,"conflit : le professeur est déjà occupé(e) au même créneau (lignes 12, 13)"
+Horaires_enseignement,18,"conflit : le professeur est déjà occupé(e) au même créneau (lignes 15, 18)"
+Calendrier_controles,4,Surveillant_2 manquant
+Calendrier_examens,4,salle manquante
+Calendrier_examens,6,Lahlou Youssef est indiqué deux fois comme surveillant (un seul conservé)
