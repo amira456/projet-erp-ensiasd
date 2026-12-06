@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Filières -->
+    <record id="view_filiere_list" model="ir.ui.view">
+        <field name="name">ensiasd.filiere.list</field>
+        <field name="model">ensiasd.filiere</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="name"/>
+                <field name="code"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_filiere" model="ir.actions.act_window">
+        <field name="name">Filières</field>
+        <field name="res_model">ensiasd.filiere</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <!-- Modules -->
+    <record id="view_module_list" model="ir.ui.view">
+        <field name="name">ensiasd.module.list</field>
+        <field name="model">ensiasd.module</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="name"/>
+                <field name="code"/>
+                <field name="filiere_id"/>
+                <field name="semester"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_module" model="ir.actions.act_window">
+        <field name="name">Modules</field>
+        <field name="res_model">ensiasd.module</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <!-- Notes -->
+    <record id="view_note_list" model="ir.ui.view">
+        <field name="name">ensiasd.note.list</field>
+        <field name="model">ensiasd.note</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="student_id"/>
+                <field name="module_id"/>
+                <field name="note_controle"/>
+                <field name="note_examen"/>
+                <field name="note_finale"/>
+                <field name="resultat" widget="badge"
+                       decoration-success="resultat == 'valide'"
+                       decoration-danger="resultat == 'non_valide'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_note_search" model="ir.ui.view">
+        <field name="name">ensiasd.note.search</field>
+        <field name="model">ensiasd.note</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="student_id"/>
+                <field name="module_id"/>
+                <filter name="valide" string="Validé"
+                        domain="[('resultat', '=', 'valide')]"/>
+                <filter name="non_valide" string="Non validé"
+                        domain="[('resultat', '=', 'non_valide')]"/>
+                <group>
+                    <filter name="group_module" string="Module"
+                            context="{'group_by': 'module_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_note" model="ir.actions.act_window">
+        <field name="name">Notes</field>
+        <field name="res_model">ensiasd.note</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <menuitem id="menu_note" name="Notes" parent="menu_ensiasd_root"
+              action="action_note" sequence="20"/>
+    <menuitem id="menu_module" name="Modules" parent="menu_ensiasd_root"
+              action="action_module" sequence="30"/>
+    <menuitem id="menu_filiere" name="Filières" parent="menu_ensiasd_root"
+              action="action_filiere" sequence="40"/>
+</odoo>

@@ -1,0 +1,13 @@
+id,name,model_id,group_id/id,operation,domain
+access_course_doc_prof,course.doc.professeur,ensiasd.course.document,ensiasd_resume.group_professeur,crud,"[('professor_id', '=', user.id)]"
+access_course_doc_etu,course.doc.etudiant,ensiasd.course.document,ensiasd_resume.group_etudiant,r,"[('state', '=', 'done')]"
+access_course_doc_admin,course.doc.admin,ensiasd.course.document,base.group_system,crud,
+access_filiere_prof,filiere.professeur,ensiasd.filiere,ensiasd_resume.group_professeur,r,
+access_filiere_etu,filiere.etudiant,ensiasd.filiere,ensiasd_resume.group_etudiant,r,
+access_filiere_admin,filiere.admin,ensiasd.filiere,base.group_system,crud,
+access_module_prof,module.professeur,ensiasd.module,ensiasd_resume.group_professeur,r,
+access_module_etu,module.etudiant,ensiasd.module,ensiasd_resume.group_etudiant,r,
+access_module_admin,module.admin,ensiasd.module,base.group_system,crud,
+access_note_prof,note.professeur,ensiasd.note,ensiasd_resume.group_professeur,crud,
+access_note_etu,note.etudiant,ensiasd.note,ensiasd_resume.group_etudiant,r,"[('student_id', '=', user.partner_id.id)]"
+access_note_admin,note.admin,ensiasd.note,base.group_system,crud,
