@@ -1,6 +1,7 @@
 import base64
 import io
 import logging
+import re
 import time
 
 import requests
@@ -13,6 +14,31 @@ _logger = logging.getLogger(__name__)
 OLLAMA_URL = "http://localhost:11434/api/generate"
 OLLAMA_MODEL = "qwen2.5:1.5b"
 CHUNK_SIZE = 4000  # caractères par morceau de cours
+
+CONSIGNE_FORMAT = (
+    "\n\nIMPORTANT : réponds en texte brut, sans aucune mise en forme "
+    "Markdown (pas de #, pas de **, pas de `). Pour les titres, écris "
+    "simplement une ligne de texte ; pour les listes, commence chaque "
+    "ligne par un tiret."
+)
+
+
+def nettoyer_markdown(texte):
+    """Retire la mise en forme Markdown (#, **, `, puces) du texte généré."""
+    lignes = []
+    for ligne in texte.splitlines():
+        s = ligne.rstrip()
+        titre = re.match(r"^\s*#{1,6}\s*(.+)$", s)
+        if titre:
+            s = titre.group(1).strip().strip("*").strip().upper()
+        else:
+            s = re.sub(r"^(\s*)[-*+]\s+", r"\1- ", s)
+        s = s.replace("**", "").replace("__", "")
+        s = re.sub(r"`([^`]*)`", r"\1", s)
+        s = re.sub(r"(?<![\w*])\*(?=\S)([^*\n]+?)(?<=\S)\*(?![\w*])", r"\1", s)
+        lignes.append(s)
+    texte = "\n".join(lignes)
+    return re.sub(r"\n{3,}", "\n\n", texte).strip()
 
 
 class CourseDocument(models.Model):
@@ -96,7 +122,7 @@ class CourseDocument(models.Model):
     def _call_llm(self, prompt):
         response = requests.post(
             OLLAMA_URL,
-            json={"model": OLLAMA_MODEL, "prompt": prompt, "stream": False},
+            json={"model": OLLAMA_MODEL, "prompt": prompt + CONSIGNE_FORMAT, "stream": False},
             timeout=600,
         )
         response.raise_for_status()
@@ -139,7 +165,7 @@ class CourseDocument(models.Model):
                     "N'invente rien.\n\nRÉSUMÉS :\n" + "\n\n".join(partials))
 
             self.write({
-                'summary': final,
+                'summary': nettoyer_markdown(final),
                 'state': 'done',
                 'summary_date': fields.Datetime.now(),
                 'ai_model': OLLAMA_MODEL,

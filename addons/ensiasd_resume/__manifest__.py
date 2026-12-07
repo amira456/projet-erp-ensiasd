@@ -1,9 +1,9 @@
 {
     'name': 'ENSIASD - Résumé de cours par IA',
-    'version': '20.0.1.1.0',
+    'version': '20.0.1.2.0',
     'category': 'Education',
-    'summary': "Supports de cours, résumés par IA, filières, modules et notes",
-    'depends': ['base'],
+    'summary': "Supports de cours, résumés par IA et notes",
+    'depends': ['base', 'website_slides'],
     'data': [
         'security/security.xml',
         'security/ir.access.csv',

@@ -6,37 +6,6 @@ POIDS_EXAMEN = 0.6
 SEUIL_VALIDATION = 10.0
 
 
-class Filiere(models.Model):
-    _name = 'ensiasd.filiere'
-    _description = 'Filière'
-    _order = 'name'
-
-    name = fields.Char('Filière', required=True)
-    code = fields.Char('Code', required=True)
-
-
-class Module(models.Model):
-    _name = 'ensiasd.module'
-    _description = 'Module'
-    _order = 'filiere_id, semester, name'
-
-    name = fields.Char('Intitulé', required=True)
-    code = fields.Char('Code')
-    filiere_id = fields.Many2one('ensiasd.filiere', string='Filière',
-                                 required=True)
-    semester = fields.Selection(
-        [('S1', 'S1'), ('S2', 'S2'), ('S3', 'S3'),
-         ('S4', 'S4'), ('S5', 'S5'), ('S6', 'S6')], string='Semestre')
-
-    @api.depends('name', 'filiere_id.code')
-    def _compute_display_name(self):
-        for rec in self:
-            if rec.filiere_id and rec.filiere_id.code:
-                rec.display_name = "%s — %s" % (rec.name, rec.filiere_id.code)
-            else:
-                rec.display_name = rec.name or ''
-
-
 class Note(models.Model):
     _name = 'ensiasd.note'
     _description = 'Note'
@@ -45,8 +14,8 @@ class Note(models.Model):
     student_id = fields.Many2one(
         'res.partner', string='Étudiant', required=True,
         domain=[('category_id.name', '=', 'Étudiant')])
-    module_id = fields.Many2one('ensiasd.module', string='Module',
-                                required=True)
+    module_id = fields.Many2one(
+        'slide.channel', string='Module', required=True, ondelete='cascade')
     note_controle = fields.Float("Note de contrôle", digits=(4, 2))
     note_examen = fields.Float("Note d'examen", digits=(4, 2))
     note_finale = fields.Float("Note finale", digits=(4, 2),

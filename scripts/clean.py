@@ -5,7 +5,7 @@ clean.py - Nettoyage et préparation de la migration des 7 fichiers Excel.
 
 Entrée  : data_excel/*.xlsx
 Sortie  : data_excel/clean/
-  - import_1_filieres.csv ... import_7_examens.csv : fichiers prêts pour
+  - import_1_modules_elearning.csv ... import_6_examens.csv : fichiers prêts pour
     l'outil d'import d'Odoo (colonnes = champs Odoo, identifiants externes)
   - propre_*.csv              : les tables nettoyées (contrôle visuel)
   - corrections.csv           : chaque valeur corrigée (avant / après / règle)
@@ -736,17 +736,18 @@ def ecrire_csv(nom, champs, lignes, encodage="utf-8", afficher=True):
 
 def exporter(profs, modules, etudiants, notes, controles, examens):
     print("\nFichiers d'import Odoo :")
-    ecrire_csv("import_1_filieres.csv", ["id", "name", "code"],
-               [dict(id=f"fil_{c}", name=n, code=c) for c, n in FILIERES.items()])
-    ecrire_csv("import_2_modules.csv",
-               ["id", "name", "code", "filiere_id/id", "semester"],
-               [{"id": f"mod_{m['code']}", "name": m["intitule"],
-                 "code": m["code"], "filiere_id/id": f"fil_{m['filiere']}",
-                 "semester": m["semestre"]} for m in modules])
+    # modules -> cours de l'application e-Learning (slide.channel)
+    ecrire_csv("import_1_modules_elearning.csv",
+               ["id", "name", "description", "is_published"],
+               [{"id": f"mod_{m['code']}",
+                 "name": f"{m['intitule']} - {m['filiere']}",
+                 "description": f"Module {m['code']} - {FILIERES[m['filiere']]}"
+                                f" - Semestre {m['semestre']}",
+                 "is_published": "1"} for m in modules])
     # étudiants (res.partner) : les comptes de test existent déjà dans Odoo
     emails_test = {m.lower() for m in COMPTES_TEST}
     importables = [s for s in etudiants if s["email"] not in emails_test]
-    ecrire_csv("import_3_etudiants.csv",
+    ecrire_csv("import_2_etudiants.csv",
                ["id", "name", "email", "phone", "ref", "category_id"],
                [dict(id=f"etu_{int(s['id']):03d}",
                      name=f"{s['nom']} {s['prenom']}", email=s["email"],
@@ -756,7 +757,7 @@ def exporter(profs, modules, etudiants, notes, controles, examens):
                          if s["filiere"] else [])))
                 for s in importables])
     # professeurs (hr.employee)
-    ecrire_csv("import_4_professeurs.csv",
+    ecrire_csv("import_3_professeurs.csv",
                ["id", "name", "work_email", "work_phone", "job_title"],
                [dict(id=f"prof_{p['id_prof']}", name=f"{p['nom']} {p['prenom']}",
                      work_email=p["email"], work_phone=p["telephone"],
@@ -765,7 +766,7 @@ def exporter(profs, modules, etudiants, notes, controles, examens):
     # notes (ensiasd.note) ; comptes test : étudiant désigné par son nom
     nom_etu = {s["id"]: f"{s['nom']} {s['prenom']}" for s in etudiants}
     test_ids = {s["id"] for s in etudiants if s["email"] in emails_test}
-    ecrire_csv("import_5_notes.csv",
+    ecrire_csv("import_4_notes.csv",
                ["id", "student_id/id", "module_id/id", "note_controle",
                 "note_examen"],
                [{"id": f"note_{int(x['id_etudiant']):03d}_{x['code_module']}",
@@ -776,15 +777,15 @@ def exporter(profs, modules, etudiants, notes, controles, examens):
                 for x in notes if x["id_etudiant"] not in test_ids])
     notes_test = [x for x in notes if x["id_etudiant"] in test_ids]
     if notes_test:
-        ecrire_csv("import_5b_notes_comptes_test.csv",
+        ecrire_csv("import_4b_notes_comptes_test.csv",
                    ["student_id", "module_id/id", "note_controle", "note_examen"],
                    [{"student_id": nom_etu[x["id_etudiant"]],
                      "module_id/id": f"mod_{x['code_module']}",
                      "note_controle": fmt(x["note_controle"]),
                      "note_examen": fmt(x["note_examen"])} for x in notes_test])
     # calendrier (calendar.event)
-    for liste, genre, nom in ((controles, "Contrôle", "import_6_controles.csv"),
-                              (examens, "Examen", "import_7_examens.csv")):
+    for liste, genre, nom in ((controles, "Contrôle", "import_5_controles.csv"),
+                              (examens, "Examen", "import_6_examens.csv")):
         lignes = []
         for x in liste:
             intitule = MODULES_REF[x["code_module"]]

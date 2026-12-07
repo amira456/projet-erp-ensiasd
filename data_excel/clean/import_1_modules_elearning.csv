@@ -1,0 +1,11 @@
+id,name,description,is_published
+mod_GI1,Programmation Python - GI,Module GI1 - Génie Informatique - Semestre S1,1
+mod_GI2,Bases de données - GI,Module GI2 - Génie Informatique - Semestre S1,1
+mod_GI3,Réseaux - GI,Module GI3 - Génie Informatique - Semestre S2,1
+mod_GI4,Systèmes d'exploitation - GI,Module GI4 - Génie Informatique - Semestre S2,1
+mod_GI5,Développement Web - GI,Module GI5 - Génie Informatique - Semestre S1,1
+mod_ID1,Statistiques et probabilités - ID,Module ID1 - Ingénierie des Données - Semestre S2,1
+mod_ID2,Entrepôts de données - ID,Module ID2 - Ingénierie des Données - Semestre S2,1
+mod_ID3,Machine Learning - ID,Module ID3 - Ingénierie des Données - Semestre S2,1
+mod_ID4,Big Data et Spark - ID,Module ID4 - Ingénierie des Données - Semestre S1,1
+mod_ID5,Visualisation de données - ID,Module ID5 - Ingénierie des Données - Semestre S2,1
