@@ -41,16 +41,23 @@ def nettoyer_markdown(texte):
     return re.sub(r"\n{3,}", "\n\n", texte).strip()
 
 
+def professeur_par_defaut(env):
+    employe = env['hr.employee'].sudo().search(
+        [('user_id', '=', env.uid)], limit=1)
+    return employe.id if employe else False
+
+
 class CourseDocument(models.Model):
     _name = 'ensiasd.course.document'
     _description = 'Support de cours'
     _order = 'create_date desc'
 
     name = fields.Char('Titre du cours', required=True)
-    module_name = fields.Char('Module')
+    module_id = fields.Many2one('slide.channel', string='Module')
     professor_id = fields.Many2one(
-        'res.users', string='Professeur',
-        default=lambda self: self.env.user)
+        'hr.employee', string='Professeur',
+        domain=[('job_title', '=', 'Professeur')],
+        default=lambda self: professeur_par_defaut(self.env))
     file = fields.Binary('Support (PDF)', attachment=True)
     filename = fields.Char('Nom du fichier')
     summary = fields.Text('Résumé IA', readonly=True)

@@ -3,7 +3,7 @@
     'version': '20.0.1.2.0',
     'category': 'Education',
     'summary': "Supports de cours, résumés par IA et notes",
-    'depends': ['base', 'website_slides'],
+    'depends': ['base', 'hr', 'website_slides'],
     'data': [
         'security/security.xml',
         'security/ir.access.csv',
